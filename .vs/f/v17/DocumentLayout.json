@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\AirportGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\AirportGraph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\FlightSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\RunwayQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\RunwayQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightBST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\FlightBST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\Flight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{943851B4-6A8E-4E02-B20F-CCD15238A6C9}|f\\f.vcxproj|solutionrelative:f\\Flight.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AirportGraph.h",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\AirportGraph.h",
+              "RelativeDocumentMoniker": "f\\AirportGraph.h",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\AirportGraph.h",
+              "RelativeToolTip": "f\\AirportGraph.h",
+              "ViewState": "AgIAAA0CAAAAAAAAAAAAAPMBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:29:11.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FlightSystem.h",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightSystem.h",
+              "RelativeDocumentMoniker": "f\\FlightSystem.h",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightSystem.h",
+              "RelativeToolTip": "f\\FlightSystem.h",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAACABAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:49:06.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RunwayQueue.h",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\RunwayQueue.h",
+              "RelativeDocumentMoniker": "f\\RunwayQueue.h",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\RunwayQueue.h",
+              "RelativeToolTip": "f\\RunwayQueue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:27:40.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Flight.h",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\Flight.h",
+              "RelativeDocumentMoniker": "f\\Flight.h",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\Flight.h",
+              "RelativeToolTip": "f\\Flight.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:24:57.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlightBST.h",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightBST.h",
+              "RelativeDocumentMoniker": "f\\FlightBST.h",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\FlightBST.h",
+              "RelativeToolTip": "f\\FlightBST.h",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAAIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T16:26:18.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\main.cpp",
+              "RelativeDocumentMoniker": "f\\main.cpp",
+              "ToolTip": "C:\\Users\\fateh\\OneDrive\\Desktop\\f\\f\\main.cpp",
+              "RelativeToolTip": "f\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T16:50:04.702Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
